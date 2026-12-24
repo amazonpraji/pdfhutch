@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="PDFHutch">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="0" x2="96" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#12857F"/>
+      <stop offset="0.55" stop-color="#0B6E6E"/>
+      <stop offset="1" stop-color="#074B52"/>
+    </linearGradient>
+    <clipPath id="mask">
+      <rect x="0" y="0" width="108" height="108" rx="24"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#mask)">
+    <rect width="108" height="108" fill="url(#bg)"/>
+    <circle cx="54" cy="54" r="38" fill="#FFFFFF" fill-opacity="0.13"/>
+    <path d="M28 51 L54 27 L80 51" fill="none" stroke="#F2B84B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M42 41 H60.5 L71 51.5 V75 A5 5 0 0 1 66 80 H42 A5 5 0 0 1 37 75 V46 A5 5 0 0 1 42 41 Z" fill="#FFFFFF"/>
+    <path d="M60.5 41 V47 A4.5 4.5 0 0 0 65 51.5 H71 Z" fill="#B9DEDB"/>
+    <path d="M45 58 H57 M45 65.5 H63 M45 73 H59" fill="none" stroke="#0B6E6E" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+</svg>

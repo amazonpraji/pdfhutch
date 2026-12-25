@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy · PDFHutch</title>
-  <meta name="description" content="How PDFHutch handles your data: no collection, no tracking, everything stays on your device.">
+  <meta name="description" content="How PDFHutch handles your data: on-device document processing, AdMob ads on the free plan, Google Play subscriptions and your privacy choices.">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="site.css">
 </head>
@@ -24,60 +24,88 @@
   <main class="legal">
     <article class="legal-card">
 <h1>PDFHutch Privacy Policy</h1>
-<p class="meta"><strong>Effective date:</strong> 24 December 2026</p>
+<p class="meta"><strong>Effective date:</strong> 25 December 2026</p>
 <p class="meta"><strong>App:</strong> PDFHutch for Android (package <code>com.pdfhutch.app</code>)</p>
 <p class="meta"><strong>Provider:</strong> NetroStack (&quot;NetroStack&quot;, &quot;we&quot;, &quot;us&quot; or &quot;our&quot;)</p>
 <p class="meta"><strong>Contact:</strong> <a href="mailto:contact@netrostack.com">contact@netrostack.com</a></p>
 <h2>1. Our privacy promise</h2>
-<p>PDFHutch is an offline PDF and Office toolkit for Android. Every tool runs on your device. The app is designed so that your documents, file names and usage never reach us: there is no account, no sign-up, no advertising, no analytics, no crash reporting, no advertising identifier and no third-party tracking SDK.</p>
-<p>PDFHutch is distributed without the Android internet permission, so the app cannot send your documents, file names, usage information or any other data off your device.</p>
+<p>PDFHutch is an on-device PDF and Office toolkit for Android. Document processing — PDF tools, Office conversion, image conversion, camera scanning, OCR and text extraction — runs on your device. Your documents and file names are not uploaded to us, and no account or sign-in is required.</p>
+<p>PDFHutch is free to use with ads. The free version includes the Google Mobile Ads (AdMob) SDK and the Google User Messaging Platform (UMP) consent SDK. PDFHutch Pro is an optional monthly subscription sold and processed through Google Play; the app uses the Google Play Billing Library only to read your subscription status, show the localized price and start or manage a purchase.</p>
+<p>We do not operate any server that receives your documents, and we do not include third-party analytics or crash-reporting SDKs.</p>
 <h2>2. Information we collect</h2>
-<p>We do not collect, receive, store, sell, rent or share any personal information or usage data through the PDFHutch app.</p>
+<p>We do not collect, receive, store, sell, rent or share personal information or usage data through our own systems. Some data is processed locally on your device, and Google processes limited data on our behalf for ads and billing, as described below.</p>
 <ul>
-<li><strong>No account information:</strong> you do not create an account and we do not ask for your name, email address or phone number.</li>
-<li><strong>No usage data or analytics:</strong> the app contains no analytics SDK, telemetry or crash-reporting service.</li>
-<li><strong>No device identifiers:</strong> we do not access the advertising ID or any other device identifier.</li>
-<li><strong>No location data:</strong> the app has no location permission.</li>
-<li><strong>No payment data:</strong> the app is free and has no in-app purchases or subscriptions.</li>
+<li><strong>No account information:</strong> there is no PDFHutch account. We do not ask for your name, email address or phone number.</li>
+<li><strong>No analytics or crash reporting from us:</strong> the app contains no analytics, telemetry or crash-reporting service operated by us or by a third party.</li>
+<li><strong>Files and library data stay on your device:</strong> document contents, file names, the local library index and app settings remain in the app's private storage.</li>
+<li><strong>Advertising data (free plan only):</strong> the Google Mobile Ads SDK may automatically collect and share certain data to deliver ads, measure ad performance, prevent fraud and comply with law. This can include device or other identifiers (such as the advertising ID), IP address (which may be used to estimate general location), app interactions (such as launches and ad interactions), and diagnostic information such as crash logs and performance data. See sections 4 and 7.</li>
+<li><strong>Purchase data:</strong> Google Play processes your subscription purchase. We do not receive or store your payment method, card details or billing address. The app receives the purchase result and subscription status from Google Play so it can unlock and restore Pro.</li>
+<li><strong>No location permission:</strong> the app requests no location permission. IP addresses processed by Google advertising may be used to estimate coarse location.</li>
 </ul>
 <h2>3. Files you choose and how they are processed</h2>
 <p>PDFHutch works only with files you choose to open:</p>
 <ul>
 <li><strong>Opening documents:</strong> you pick PDFs, Word files, Excel workbooks, PowerPoint presentations or images through Android's system file picker or photo picker. The chosen file is copied into the app's private cache on your device so a tool can process it.</li>
 <li><strong>PDF tools and Office conversion:</strong> every operation, including Word, Excel and PowerPoint to PDF conversion, is performed entirely on your device. Office files are rendered by open-source engines bundled inside the app; their web content is served from the app's own files through an in-process local origin and network loads are blocked.</li>
-<li><strong>Camera scanning:</strong> scanning opens your device's camera app through Android's standard capture intent. Captured photos stay in the app's private cache.</li>
+<li><strong>Camera scanning:</strong> scanning opens your device's camera app through Android's standard capture intent. Captured photos stay in the app's private cache. No camera permission is required because the system camera app takes each picture.</li>
+<li><strong>OCR (Pro feature):</strong> when you enable searchable text for a scan, the bundled on-device ML Kit text-recognition models (Latin, Japanese or Korean) process the page image on your device and add an invisible text layer to the PDF. OCR images are not sent to Google or to us. No model download is required.</li>
 <li><strong>Temporary copies:</strong> working copies are deleted when a job finishes, when you leave the tool screen, or when the app starts again. You can also clear temporary files at any time in Settings.</li>
 <li><strong>Your library:</strong> converted documents and extracted text are saved in the app's private storage until you delete them, use &quot;Delete all files&quot;, clear the app's storage, or uninstall the app.</li>
-<li><strong>No platform permissions:</strong> PDFHutch does not request internet, storage, camera, microphone, contacts, location or any other platform permission.</li>
+<li><strong>Permissions:</strong> PDFHutch's own manifest declares only the Android <code>INTERNET</code> permission, used for Google Mobile Ads (ads and consent) and Google Play Billing (subscription status, price lookup, purchase and restore). It is not used to upload your documents. The bundled Google SDKs merge additional permissions into the installed app: <code>com.android.vending.BILLING</code> (subscriptions), <code>ACCESS_NETWORK_STATE</code> (network availability for ads/billing), <code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code> and <code>ACCESS_ADSERVICES_TOPICS</code> (advertising ID and Privacy Sandbox attribution/topics on supported Android versions), <code>WAKE_LOCK</code> and <code>FOREGROUND_SERVICE</code> (SDK background work), plus an app-owned AndroidX signature permission (<code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>). The app requests no storage, camera, microphone, contacts or location permission. You can reset or delete your advertising ID in Android settings.</li>
 </ul>
 <p>We cannot see, access or recover the files in your library. They remain on your device.</p>
-<h2>4. When you choose to share</h2>
-<p>PDFHutch never shares a file automatically. When you tap Share or export, the app copies that single file into a temporary cache folder and hands it to the app or service you choose. What happens next is governed by that app's or service's own privacy policy. Temporary share copies are removed when you share again, clear temporary files, leave the tool or restart the app.</p>
-<h2>5. Bundled libraries and third-party services</h2>
-<p>No third-party service receives data from PDFHutch. The app includes open-source libraries that run locally on your device:</p>
+<h2>4. Advertising and consent (free plan)</h2>
+<p>The free version of PDFHutch shows ads supplied by Google AdMob:</p>
 <ul>
-<li><strong>PDFBox-Android</strong>, <strong>Bouncy Castle</strong>, and Android's built-in <code>PdfRenderer</code> / <code>PdfDocument</code> for PDF processing, text extraction, encryption and rendering.</li>
+<li>A banner ad on the Home and Tools hub screens, placed above the bottom navigation bar.</li>
+<li>An occasional full-screen interstitial ad after a successful export or save, subject to frequency limits. Interstitials are never shown inside the scanner, viewer, file picker, paywall, legal or result-list flows before a successful save, and never after errors, cancellations or empty results.</li>
+</ul>
+<p><strong>No ads for Pro subscribers.</strong> When PDFHutch Pro is active, the app makes no ad requests, removes banners and interstitials immediately and does not show rewarded ads. There are no rewarded ads in the current version.</p>
+<p><strong>Consent and opt-out.</strong> On first launch (and where required by law), the Google User Messaging Platform SDK asks for your consent to personalized advertising if you are in the European Economic Area, the United Kingdom, Switzerland or another region where consent is required. You can change your choice or opt-out of personalized ads at any time in the app via Settings → Ad privacy choices while you are on the free plan. You can also reset AD_ID or delete AD_ID and manage ad personalization in your device's Google settings (for example Settings → Google → Ads on Android).</p>
+<p><strong>Google's role.</strong> Google acts as an independent data controller or processor for advertising depending on the context and your region. Google may collect and share the data categories described in section 2 to provide, measure and improve ads and to prevent fraud. For more information, see Google's Privacy Policy at https://policies.google.com/privacy and &quot;How Google uses information from sites or apps that use our services&quot; at https://policies.google.com/technologies/partner-sites.</p>
+<p>If ads fail to load or you do not consent, the ad container collapses and the app remains fully usable.</p>
+<h2>5. Subscriptions and Google Play Billing</h2>
+<p>PDFHutch Pro is a monthly auto-renewing subscription (product ID <code>pdfhutch_pro_monthly</code>) with no free trial and no promo price. There is no PDFHutch account; Pro is tied to the Google account used to buy it on Google Play.</p>
+<ul>
+<li>The localized price and billing period are retrieved from Google Play when you open the paywall. If Google Play is unavailable, the paywall shows that the price is unavailable and does not invent a price.</li>
+<li>Payment is charged to your Google Play account after you confirm the purchase. Google Play handles payment processing, taxes, receipts, renewals and refunds under Google's terms.</li>
+<li>To manage or cancel, open Google Play Store → Payments and subscriptions → Subscriptions, or use the &quot;Manage subscription&quot; button in the app. Cancelling stops future renewals; access continues until the end of the paid period, as determined by Google Play.</li>
+<li>&quot;Restore purchases&quot; asks Google Play for the current subscription status of your Google account. We do not store purchase tokens on any server; entitlement is checked on your device from Google Play purchase data.</li>
+</ul>
+<h2>6. When you choose to share</h2>
+<p>PDFHutch never shares a file automatically. When you tap Share or export, the app copies that single file into a temporary cache folder and hands it to the app or service you choose. What happens next is governed by that app's or service's own privacy policy. Temporary share copies are removed when you share again, clear temporary files, leave the tool or restart the app.</p>
+<h2>7. Bundled libraries and third-party services</h2>
+<p><strong>Open-source libraries that run locally on your device:</strong></p>
+<ul>
+<li><strong>PDFBox-Android</strong> and <strong>Bouncy Castle</strong> for PDF processing, text extraction, encryption and repair; Android's built-in <code>PdfRenderer</code> / <code>PdfDocument</code> for rendering and PDF creation.</li>
 <li><strong>docx-preview</strong>, <strong>SheetJS</strong>, <strong>PptxViewJS</strong>, <strong>JSZip</strong> and <strong>Chart.js</strong> for offline Office document rendering.</li>
 <li><strong>AndroidX</strong>, <strong>Jetpack Compose</strong>, <strong>Material Components</strong> and <strong>Kotlin / kotlinx.coroutines</strong> for the interface and runtime.</li>
 </ul>
-<p>These libraries contain no advertising, analytics or tracking code and send no data anywhere. Their licence texts are available under Settings → Open-source licences in the app and in the project's <code>docs/licenses.html</code> page.</p>
-<p>If you install PDFHutch through Google Play, Google processes information about your Google account, device and downloads under Google's own privacy policy. We do not receive personal information from Google Play; we only see aggregated developer statistics.</p>
-<h2>6. Children's privacy</h2>
-<p>PDFHutch is not directed to children under 13 years of age, or under 16 where that higher age applies under local law. We do not knowingly collect personal information from children. Because the app does not collect personal data, children's data is not at risk from using the app. If you believe a child has sent personal information to us by email, contact us and we will delete it.</p>
-<h2>7. Data retention and deletion</h2>
-<p>We hold no personal data about you. Files and the small library index (title, type, source label, date, size, page count and favourite flag) exist only in PDFHutch's private storage on your device. You can delete individual files in the Files tab, use &quot;Delete all files&quot; in Settings, or uninstall the app to remove all app data. Temporary files are deleted automatically and can be cleared manually in Settings.</p>
+<p><strong>Google SDKs:</strong></p>
+<ul>
+<li><strong>ML Kit Text Recognition</strong> (Latin, Japanese, Korean models bundled in the app) for on-device OCR. Recognition runs on your device; ML Kit may collect generic diagnostics and usage metrics such as API configuration, event type, error codes and performance metrics, as described in Google's ML Kit terms and privacy notice. Scanned images and recognized text are not sent to Google by PDFHutch.</li>
+<li><strong>Google Mobile Ads (AdMob) SDK</strong> and <strong>User Messaging Platform SDK</strong> for ads and consent on the free plan, as described in sections 2 and 4.</li>
+<li><strong>Google Play Billing Library</strong> for subscription purchases, price lookup, purchase restoration and entitlement checks, as described in section 5.</li>
+</ul>
+<p>These Google SDKs are governed by Google's Privacy Policy (https://policies.google.com/privacy). They may collect device and usage data as described in section 2 even when you do not have a PDFHutch account. Licence texts for open-source components are available under Settings → Open-source licences in the app and on the project's <code>licenses.html</code> page.</p>
+<h2>8. Children's privacy</h2>
+<p>PDFHutch is not directed to children under 13 years of age, or under 16 where that higher age applies under local law. We do not knowingly collect personal information from children through the app. Ads on the free plan are provided by Google AdMob; the app does not set a tag for users under the age of consent. If you believe a child has sent personal information to us by email, contact us and we will delete it.</p>
+<h2>9. Data retention and deletion</h2>
+<p>We hold no personal data about you on our own systems. Files and the small library index (title, type, source label, date, size, page count and favourite flag) exist only in PDFHutch's private storage on your device. You can delete individual files in the Files tab, use &quot;Delete all files&quot; in Settings, clear the app's storage, or uninstall the app to remove all local app data. Temporary files are deleted automatically and can be cleared manually in Settings.</p>
+<p>Deleting the app or files does not cancel a Pro subscription. Cancel subscriptions in Google Play Store → Payments and subscriptions → Subscriptions.</p>
 <p>If you contact us by email, we receive your email address, message and any attachments you send. We use them only to respond to your inquiry, keep them only as long as needed for that purpose or as required by law, and you may ask us to delete them at any time by writing to <a href="mailto:contact@netrostack.com">contact@netrostack.com</a>.</p>
-<h2>8. Security</h2>
-<p>PDFHutch processes files locally, requests no platform permissions and keeps its library in app-private storage. Cloud backup and device-to-device transfer of app data are disabled. WebView remote debugging is disabled and each Office conversion runs in a fresh, network-blocked WebView whose cache is cleared afterwards. File names and document contents are not written to logs.</p>
-<p>No method of storage or processing is perfectly secure. You are responsible for protecting access to your device (for example with a screen lock), for keeping backups of documents you cannot afford to lose, and for reviewing converted files before relying on them. Because PDFHutch does not upload documents, it cannot recover files lost from your device.</p>
-<h2>9. International data transfers</h2>
-<p>We do not receive personal data from the app, so there are no international transfers of app data. Email inquiries you send us are handled through our email provider and only for responding to you.</p>
-<h2>10. Your privacy rights</h2>
-<p>Data protection laws such as the GDPR and UK GDPR, and state laws such as the CCPA/CPRA, give individuals rights to access, correct, delete, port or restrict processing of their personal information, to object to processing, and to opt out of the sale or sharing of personal information. Because PDFHutch does not collect personal data through the app, there is no app data for us to access or delete.</p>
-<p>If you have contacted us by email, you may request access to, correction of or deletion of your correspondence, or object to our handling of it, by emailing <a href="mailto:contact@netrostack.com">contact@netrostack.com</a>. We do not sell or share personal information. We will respond within the time required by applicable law. You also have the right to lodge a complaint with your local data protection authority.</p>
-<h2>11. Changes to this privacy policy</h2>
+<h2>10. Security</h2>
+<p>PDFHutch processes files locally, keeps its library in app-private storage and sends documents only to other apps you explicitly choose. Cloud backup and device-to-device transfer of app data are disabled. WebView remote debugging is disabled and each Office conversion runs in a fresh, network-blocked WebView whose cache is cleared afterwards. File names and document contents are not written to logs. Network connections made by the Google SDKs use HTTPS.</p>
+<p>No method of storage, processing or transmission is perfectly secure. You are responsible for protecting access to your device (for example with a screen lock), for keeping backups of documents you cannot afford to lose, and for reviewing converted files before relying on them. Because PDFHutch does not upload documents, it cannot recover files lost from your device.</p>
+<h2>11. International data transfers</h2>
+<p>We do not receive your documents or operate servers that store them. Google processes advertising, diagnostics and billing data in countries where Google and its affiliates operate, including the United States, under appropriate safeguards described in Google's privacy policy. Email inquiries you send us are handled through our email provider and only for responding to you.</p>
+<h2>12. Your privacy rights and choices</h2>
+<p>Data protection laws such as the GDPR and UK GDPR, and state laws such as the CCPA/CPRA, give you rights to access, correct, delete, port or restrict processing of your personal information, to object to processing, and to opt out of sale or sharing (including targeted advertising). PDFHutch does not collect personal data through its own systems, so we have no app data to access or delete on your behalf.</p>
+<p>For data processed by Google for ads, you can use the consent choices in Settings → Ad privacy choices (where applicable), the ad settings on your device, and Google's tools at https://myadcenter.google.com. You may also contact us about how we handle your requests.</p>
+<p>If you have contacted us by email, you may request access to, correction of or deletion of your correspondence, or object to our handling of it, by emailing <a href="mailto:contact@netrostack.com">contact@netrostack.com</a>. We do not sell personal information for money. We will respond within the time required by applicable law. You also have the right to lodge a complaint with your local data protection authority.</p>
+<h2>13. Changes to this privacy policy</h2>
 <p>We may update this policy to reflect changes to the app or applicable law. When we do, we will post the updated policy with a new effective date on this page and in Settings → Privacy policy inside the app. Where required, we will give additional notice or ask for your consent. Previous versions are available on request. Continued use of the app after a policy update takes effect means you accept the updated policy.</p>
-<h2>12. Contact us</h2>
+<h2>14. Contact us</h2>
 <p>NetroStack</p>
 <p>Email: <a href="mailto:contact@netrostack.com">contact@netrostack.com</a></p>
 <p>If you have any questions about this Privacy Policy or how PDFHutch handles your data, please contact us.</p>
